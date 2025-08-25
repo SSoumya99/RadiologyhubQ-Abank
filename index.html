@@ -1,0 +1,2063 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📡 THE RADIOLOGY HUB Q&A Bank | 240+ Questions</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            color: white;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .exam-badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            padding: 8px 16px;
+            border-radius: 25px;
+            color: white;
+            font-weight: 500;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        
+        .creator-info {
+            margin: 25px 0;
+        }
+        
+        .creator-card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 25px;
+            border: 1px solid rgba(255,255,255,0.2);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .creator-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            color: white;
+        }
+        
+        .creator-card p {
+            margin: 8px 0;
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .social-links {
+            margin-top: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .social-link {
+            background: rgba(255,255,255,0.1);
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .social-link:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+        
+        .section-navigation {
+            margin-bottom: 40px;
+        }
+        
+        .section-navigation h3 {
+            text-align: center;
+            color: white;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+        }
+        
+        .section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .section-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+        
+        .section-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.2);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+        
+        .section-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-card h4 {
+            color: white;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .section-card p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .section-topics {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+        
+        .back-button-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .back-button {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .back-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        
+        .section-header {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 30px 0 20px 0;
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+        
+        .qa-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 5px solid #667eea;
+        }
+        
+        .qa-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+        }
+        
+        .question {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        
+        .question-label {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-right: 10px;
+            display: inline-block;
+        }
+        
+        .answer {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-weight: 500;
+            font-size: 1.05rem;
+        }
+        
+        .answer-label {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-right: 10px;
+            display: inline-block;
+        }
+        
+        .stats {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            color: white;
+            text-align: center;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        .search-box {
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.2);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto 30px auto;
+            display: block;
+            font-size: 1rem;
+        }
+        
+        .search-box::placeholder {
+            color: rgba(255,255,255,0.7);
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .system-tabs {
+                flex-direction: column;
+            }
+            
+            .qa-card {
+                padding: 20px;
+            }
+            
+            .question, .answer {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📡 THE RADIOLOGY HUB Q&A Bank</h1>
+            <p>240+ High-Yield Questions | Radiographer | X-Ray Tech | Radiation Technologist</p>
+            
+            <div class="creator-info">
+                <div class="creator-card">
+                    <h3>👨‍⚕️ Created By</h3>
+                    <p><strong>Soumya Prakash Sarangi</strong></p>
+                    <p>Radiographer - VSS Medical College and Hospital</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/i_am_soumya99" target="_blank" class="social-link">
+                            📸 Instagram: i_am_soumya99
+                        </a>
+                        <a href="https://t.me/THE_RADIOLOGY_HUB" target="_blank" class="social-link">
+                            📱 Telegram: THE RADIOLOGY HUB
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="exam-badges">
+                <span class="badge">🏥 RRB</span>
+                <span class="badge">🎯 AIIMS</span>
+                <span class="badge">📋 OSSSC</span>
+                <span class="badge">🏛️ State Exams</span>
+                <span class="badge">🏥 JIPMER</span>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <h3>📊 Question Bank Stats</h3>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalQuestions">0</span>
+                    <span class="stat-label">Total Questions</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="chestCount">0</span>
+                    <span class="stat-label">Chest/Respiratory</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="cnsCount">0</span>
+                    <span class="stat-label">CNS</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="cvsCount">0</span>
+                    <span class="stat-label">CVS</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="giCount">0</span>
+                    <span class="stat-label">GI/Hepatobiliary</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="mskCount">0</span>
+                    <span class="stat-label">Musculoskeletal</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="guCount">0</span>
+                    <span class="stat-label">GU/Breast/Misc</span>
+                </div>
+            </div>
+        </div>
+        
+        <input type="text" class="search-box" placeholder="🔍 Search questions..." id="searchBox" onkeyup="searchQuestions()" style="display: none;">
+        
+        <div class="section-navigation">
+            <h3>📚 Choose Your Section</h3>
+            <div class="section-grid">
+                <div class="section-card" onclick="showSection('chest')">
+                    <div class="section-icon">🫁</div>
+                    <h4>Chest / Respiratory</h4>
+                    <p>50 Questions</p>
+                    <span class="section-topics">X-ray, CT, HRCT, Pneumonia, TB, Cancer</span>
+                </div>
+                
+                <div class="section-card" onclick="showSection('cns')">
+                    <div class="section-icon">🧠</div>
+                    <h4>CNS (Brain & Spine)</h4>
+                    <p>50 Questions</p>
+                    <span class="section-topics">MRI, CT, Stroke, Tumors, Trauma</span>
+                </div>
+                
+                <div class="section-card" onclick="showSection('cvs')">
+                    <div class="section-icon">❤️</div>
+                    <h4>CVS (Heart & Vessels)</h4>
+                    <p>40 Questions</p>
+                    <span class="section-topics">Echo, Angio, Doppler, Valves</span>
+                </div>
+                
+                <div class="section-card" onclick="showSection('gi')">
+                    <div class="section-icon">🫄</div>
+                    <h4>GI / Hepatobiliary</h4>
+                    <p>40 Questions</p>
+                    <span class="section-topics">USG, CT, MRCP, Liver, Pancreas</span>
+                </div>
+                
+                <div class="section-card" onclick="showSection('msk')">
+                    <div class="section-icon">🦴</div>
+                    <h4>Musculoskeletal</h4>
+                    <p>30 Questions</p>
+                    <span class="section-topics">X-ray, MRI, Fractures, Arthritis</span>
+                </div>
+                
+                <div class="section-card" onclick="showSection('gu')">
+                    <div class="section-icon">🫘</div>
+                    <h4>GU + Breast + Misc</h4>
+                    <p>30 Questions</p>
+                    <span class="section-topics">USG, Mammography, Nuclear Med</span>
+                </div>
+            </div>
+            
+            <div class="back-button-container hidden" id="backButtonContainer">
+                <button class="back-button" onclick="showAllSections()">
+                    ← Back to All Sections
+                </button>
+            </div>
+        </div>
+        
+        <div id="questionsContainer"></div>
+    </div>
+
+    <script>
+        const questions = [
+            // CHEST / RESPIRATORY SYSTEM (50 Questions)
+            {
+                id: 1,
+                system: 'chest',
+                question: 'What is the gold standard investigation for detecting pulmonary embolism?',
+                answer: 'CT Pulmonary Angiography (CTPA) - accurately detects PE with contrast enhancement'
+            },
+            {
+                id: 2,
+                system: 'chest',
+                question: 'Which is the most accurate modality for lung carcinoma staging?',
+                answer: 'PET-CT - provides both metabolic activity and anatomical details'
+            },
+            {
+                id: 3,
+                system: 'chest',
+                question: 'What is the classical X-ray finding of primary tuberculosis?',
+                answer: 'Ghon focus (peripheral lesion) + hilar lymphadenopathy = Ghon complex'
+            },
+            {
+                id: 4,
+                system: 'chest',
+                question: 'What is the characteristic X-ray finding of ARDS?',
+                answer: 'Bilateral diffuse alveolar infiltrates ("white out lungs")'
+            },
+            {
+                id: 5,
+                system: 'chest',
+                question: 'Which is the best X-ray view for detecting pneumothorax?',
+                answer: 'Expiratory PA view - better visualizes pneumothorax'
+            },
+            {
+                id: 6,
+                system: 'chest',
+                question: 'What is the classical X-ray sign of pleural effusion?',
+                answer: 'Meniscus sign - fluid level with curved upper border'
+            },
+            {
+                id: 7,
+                system: 'chest',
+                question: 'What is the X-ray appearance of pulmonary edema?',
+                answer: 'Bat wing or butterfly appearance - bilateral perihilar infiltrates'
+            },
+            {
+                id: 8,
+                system: 'chest',
+                question: 'What does the air bronchogram sign indicate in pneumonia?',
+                answer: 'Air-filled bronchi visible in consolidated lung - indicates alveolar consolidation'
+            },
+            {
+                id: 9,
+                system: 'chest',
+                question: 'What is the clinical significance of the silhouette sign?',
+                answer: 'Loss of borders of adjacent structures - helps determine location of pathology'
+            },
+            {
+                id: 10,
+                system: 'chest',
+                question: 'What is the emergency X-ray finding of tension pneumothorax?',
+                answer: 'Mediastinal shift to opposite side + tracheal deviation + flattened diaphragm'
+            },
+            {
+                id: 11,
+                system: 'chest',
+                question: 'What is the characteristic X-ray pattern of asbestosis?',
+                answer: 'Lower lobe reticulonodular opacities + pleural plaques'
+            },
+            {
+                id: 12,
+                system: 'chest',
+                question: 'What is the typical X-ray finding of sarcoidosis?',
+                answer: 'Bilateral hilar lymphadenopathy (BHL) - "potato nodes"'
+            },
+            {
+                id: 13,
+                system: 'chest',
+                question: 'What is the best modality for diagnosing bronchiectasis?',
+                answer: 'HRCT chest - shows "signet ring" sign and "tram track" sign'
+            },
+            {
+                id: 14,
+                system: 'chest',
+                question: 'What is the preferred scan for evaluating interstitial lung disease?',
+                answer: 'HRCT chest - can detect early changes not visible on X-ray'
+            },
+            {
+                id: 15,
+                system: 'chest',
+                question: 'What is the X-ray appearance of lung abscess?',
+                answer: 'Thick-walled cavity with air-fluid level'
+            },
+            {
+                id: 16,
+                system: 'chest',
+                question: 'What is the X-ray criteria for cardiomegaly?',
+                answer: 'Cardiothoracic ratio >50% on PA view'
+            },
+            {
+                id: 17,
+                system: 'chest',
+                question: 'Where is "eggshell calcification" seen in pneumoconiosis?',
+                answer: 'In hilar lymph nodes - characteristic finding in silicosis'
+            },
+            {
+                id: 18,
+                system: 'chest',
+                question: 'How to differentiate empyema from pleural effusion?',
+                answer: 'CT chest - empyema shows "split pleura sign" and loculations'
+            },
+            {
+                id: 19,
+                system: 'chest',
+                question: 'What is the characteristic CT finding of hamartoma?',
+                answer: 'Popcorn calcification - benign lung nodule'
+            },
+            {
+                id: 20,
+                system: 'chest',
+                question: 'What is the classical presentation of Pancoast tumor?',
+                answer: 'Apical lung mass + Horner syndrome + shoulder pain'
+            },
+            {
+                id: 21,
+                system: 'chest',
+                question: 'What is the clinical significance of Kerley B lines?',
+                answer: 'Pulmonary edema - indicates interstitial fluid accumulation'
+            },
+            {
+                id: 22,
+                system: 'chest',
+                question: 'Where does round pneumonia mainly occur?',
+                answer: 'In children - spherical consolidation, can mimic tumor'
+            },
+            {
+                id: 23,
+                system: 'chest',
+                question: 'What is the X-ray appearance of aspergilloma?',
+                answer: 'Fungus ball in cavity - "air crescent sign"'
+            },
+            {
+                id: 24,
+                system: 'chest',
+                question: 'What is the X-ray sign of pulmonary hypertension?',
+                answer: 'Prominent pulmonary arteries + right heart enlargement'
+            },
+            {
+                id: 25,
+                system: 'chest',
+                question: 'When is the "Golden S sign" seen in lobar collapse?',
+                answer: 'Right upper lobe collapse with hilar mass'
+            },
+            {
+                id: 26,
+                system: 'chest',
+                question: 'What is the characteristic imaging finding of mesothelioma?',
+                answer: 'Pleural thickening + pleural effusion + asbestos exposure history'
+            },
+            {
+                id: 27,
+                system: 'chest',
+                question: 'What is the HRCT pattern of hypersensitivity pneumonitis?',
+                answer: 'Ground glass opacities + centrilobular nodules'
+            },
+            {
+                id: 28,
+                system: 'chest',
+                question: 'What is the X-ray sign of pneumomediastinum?',
+                answer: 'Continuous diaphragm sign + air outlining mediastinal structures'
+            },
+            {
+                id: 29,
+                system: 'chest',
+                question: 'What is important in evaluating solitary pulmonary nodule?',
+                answer: 'Size, calcification pattern, growth rate, patient age'
+            },
+            {
+                id: 30,
+                system: 'chest',
+                question: 'What is the typical location of bronchogenic cyst?',
+                answer: 'Mediastinum (paratracheal or subcarinal)'
+            },
+            {
+                id: 31,
+                system: 'chest',
+                question: 'What is the characteristic finding of pulmonary AVM?',
+                answer: 'Feeding artery + draining vein - "cluster of grapes" appearance'
+            },
+            {
+                id: 32,
+                system: 'chest',
+                question: 'What is the HRCT classification of emphysema?',
+                answer: 'Centrilobular, panlobular, paraseptal, irregular'
+            },
+            {
+                id: 33,
+                system: 'chest',
+                question: 'What is the CT appearance of lung contusion?',
+                answer: 'Ground glass opacities + consolidation in trauma setting'
+            },
+            {
+                id: 34,
+                system: 'chest',
+                question: 'Why is contrast important in mediastinal mass evaluation?',
+                answer: 'To differentiate from vascular structures'
+            },
+            {
+                id: 35,
+                system: 'chest',
+                question: 'What is the characteristic pattern of Pneumocystis pneumonia?',
+                answer: 'Bilateral perihilar ground glass opacities'
+            },
+            {
+                id: 36,
+                system: 'chest',
+                question: 'What is the best modality for evaluating tracheal stenosis?',
+                answer: 'CT with 3D reconstruction + virtual bronchoscopy'
+            },
+            {
+                id: 37,
+                system: 'chest',
+                question: 'What is the diagnostic feature of pulmonary sequestration?',
+                answer: 'Systemic arterial supply (usually from aorta)'
+            },
+            {
+                id: 38,
+                system: 'chest',
+                question: 'What is the HRCT pattern of usual interstitial pneumonia (UIP)?',
+                answer: 'Honeycombing + traction bronchiectasis + subpleural distribution'
+            },
+            {
+                id: 39,
+                system: 'chest',
+                question: 'What does the "fallen lung sign" indicate in chest trauma?',
+                answer: 'Complete bronchial rupture - lung completely collapsed'
+            },
+            {
+                id: 40,
+                system: 'chest',
+                question: 'What is the X-ray pattern of lymphangitic carcinomatosis?',
+                answer: 'Reticulonodular opacities + septal thickening'
+            },
+            {
+                id: 41,
+                system: 'chest',
+                question: 'What is the characteristic finding of scimitar syndrome?',
+                answer: 'Anomalous pulmonary venous return + hypoplastic right lung'
+            },
+            {
+                id: 42,
+                system: 'chest',
+                question: 'What is the CT appearance of organizing pneumonia?',
+                answer: 'Peripheral consolidation + "reverse halo sign"'
+            },
+            {
+                id: 43,
+                system: 'chest',
+                question: 'What is the characteristic pattern of pulmonary alveolar proteinosis?',
+                answer: 'Crazy paving pattern - ground glass + septal thickening'
+            },
+            {
+                id: 44,
+                system: 'chest',
+                question: 'What is important in assessing chest wall invasion?',
+                answer: 'Rib destruction + soft tissue mass + pleural involvement'
+            },
+            {
+                id: 45,
+                system: 'chest',
+                question: 'What is the X-ray finding of congenital diaphragmatic hernia?',
+                answer: 'Bowel loops in chest + mediastinal shift'
+            },
+            {
+                id: 46,
+                system: 'chest',
+                question: 'Why does pulmonary edema show "butterfly pattern"?',
+                answer: 'Central distribution - peripheral lymphatics have better drainage'
+            },
+            {
+                id: 47,
+                system: 'chest',
+                question: 'What is the HRCT pattern of Langerhans cell histiocytosis?',
+                answer: 'Cystic changes + nodules in upper lobe distribution'
+            },
+            {
+                id: 48,
+                system: 'chest',
+                question: 'What does the "bulging fissure sign" indicate in pneumonia?',
+                answer: 'Klebsiella pneumonia - voluminous consolidation'
+            },
+            {
+                id: 49,
+                system: 'chest',
+                question: 'What is useful in evaluating thoracic outlet syndrome?',
+                answer: 'MRI + dynamic imaging with arm positioning'
+            },
+            {
+                id: 50,
+                system: 'chest',
+                question: 'What is the typical CT pattern of COVID-19 pneumonia?',
+                answer: 'Bilateral peripheral ground glass opacities + crazy paving'
+            },
+
+            // CNS (BRAIN & SPINE) - 50 Questions
+            {
+                id: 51,
+                system: 'cns',
+                question: 'What is the first choice investigation for detecting acute stroke?',
+                answer: 'NCCT head - rules out hemorrhage and helps decide thrombolytic therapy'
+            },
+            {
+                id: 52,
+                system: 'cns',
+                question: 'What is the best modality for brain tumor characterization?',
+                answer: 'MRI brain with contrast - better soft tissue contrast and no radiation'
+            },
+            {
+                id: 53,
+                system: 'cns',
+                question: 'What is most sensitive for detecting subarachnoid hemorrhage?',
+                answer: 'CT head within 24 hours (>95% sensitivity), MRI better after 24 hours'
+            },
+            {
+                id: 54,
+                system: 'cns',
+                question: 'What is the preferred modality in pediatric head trauma?',
+                answer: 'Ultrasound through open fontanelle - no radiation and easily available'
+            },
+            {
+                id: 55,
+                system: 'cns',
+                question: 'What is the best sequence for diagnosing multiple sclerosis?',
+                answer: 'FLAIR MRI - periventricular white matter lesions clearly visible'
+            },
+            {
+                id: 56,
+                system: 'cns',
+                question: 'What is the classical CT appearance of epidural hematoma?',
+                answer: 'Biconvex (lens-shaped) hyperdense lesion + temporal bone fracture'
+            },
+            {
+                id: 57,
+                system: 'cns',
+                question: 'What is the CT appearance of subdural hematoma?',
+                answer: 'Crescentic hyperdense lesion along brain surface'
+            },
+            {
+                id: 58,
+                system: 'cns',
+                question: 'What is the X-ray sign of hydrocephalus in pediatrics?',
+                answer: 'Increased head circumference + "beaten copper" skull appearance'
+            },
+            {
+                id: 59,
+                system: 'cns',
+                question: 'What is the characteristic MRI finding of glioblastoma?',
+                answer: 'Ring enhancement + central necrosis + surrounding edema'
+            },
+            {
+                id: 60,
+                system: 'cns',
+                question: 'What is the typical imaging feature of meningioma?',
+                answer: 'Extra-axial mass + dural tail + homogeneous enhancement'
+            },
+            {
+                id: 61,
+                system: 'cns',
+                question: 'When is diffusion restriction seen?',
+                answer: 'Acute infarct, abscess, high cellularity tumors'
+            },
+            {
+                id: 62,
+                system: 'cns',
+                question: 'What is the best modality for cerebral aneurysm screening?',
+                answer: 'MR angiography (non-invasive) or CT angiography'
+            },
+            {
+                id: 63,
+                system: 'cns',
+                question: 'What is the urgent modality for evaluating spinal cord compression?',
+                answer: 'MRI spine - shows soft tissue detail and cord compression clearly'
+            },
+            {
+                id: 64,
+                system: 'cns',
+                question: 'What is the best sequence for diagnosing disc herniation?',
+                answer: 'T2-weighted sagittal MRI - shows disc material and nerve compression'
+            },
+            {
+                id: 65,
+                system: 'cns',
+                question: 'How to differentiate brain abscess from cystic tumor?',
+                answer: 'DWI - abscess shows diffusion restriction, cystic tumor does not'
+            },
+            {
+                id: 66,
+                system: 'cns',
+                question: 'What is the protocol for evaluating pituitary adenoma?',
+                answer: 'Dedicated pituitary MRI with thin sections + contrast'
+            },
+            {
+                id: 67,
+                system: 'cns',
+                question: 'How to rule out malignancy in vertebral compression fracture?',
+                answer: 'MRI - malignant fracture shows abnormal marrow signal + soft tissue mass'
+            },
+            {
+                id: 68,
+                system: 'cns',
+                question: 'What is the characteristic MRI appearance of cavernous malformation?',
+                answer: 'Popcorn appearance - mixed signal intensity + hemosiderin rim'
+            },
+            {
+                id: 69,
+                system: 'cns',
+                question: 'What is the triad of normal pressure hydrocephalus?',
+                answer: 'Gait disturbance + dementia + urinary incontinence'
+            },
+            {
+                id: 70,
+                system: 'cns',
+                question: 'What is the MRI finding of Chiari malformation Type I?',
+                answer: 'Cerebellar tonsils >5mm below foramen magnum'
+            },
+            {
+                id: 71,
+                system: 'cns',
+                question: 'What is the characteristic feature of arteriovenous malformation?',
+                answer: 'Nidus + feeding arteries + draining veins'
+            },
+            {
+                id: 72,
+                system: 'cns',
+                question: 'What is important in evaluating spinal stenosis?',
+                answer: 'Canal diameter, ligamentum flavum thickening, facet hypertrophy'
+            },
+            {
+                id: 73,
+                system: 'cns',
+                question: 'What is the pattern of acute disseminated encephalomyelitis (ADEM)?',
+                answer: 'Bilateral asymmetric white matter lesions + gray matter involvement'
+            },
+            {
+                id: 74,
+                system: 'cns',
+                question: 'What is the typical location of craniopharyngioma?',
+                answer: 'Suprasellar region - calcification + cystic components'
+            },
+            {
+                id: 75,
+                system: 'cns',
+                question: 'What is the angiographic appearance of moyamoya disease?',
+                answer: 'Puff of smoke - collateral vessel formation'
+            },
+            {
+                id: 76,
+                system: 'cns',
+                question: 'What is the MRI appearance of syringomyelia?',
+                answer: 'CSF signal intensity cavity within spinal cord'
+            },
+            {
+                id: 77,
+                system: 'cns',
+                question: 'What is the pattern of posterior reversible encephalopathy syndrome (PRES)?',
+                answer: 'Bilateral posterior white matter edema - reversible'
+            },
+            {
+                id: 78,
+                system: 'cns',
+                question: 'What is the typical location of colloid cyst?',
+                answer: 'Third ventricle (foramen of Monro) - can cause hydrocephalus'
+            },
+            {
+                id: 79,
+                system: 'cns',
+                question: 'What is the MRI pattern of spinal metastases?',
+                answer: 'T1 hypointense + T2 hyperintense + enhancement'
+            },
+            {
+                id: 80,
+                system: 'cns',
+                question: 'What is the best sequence for diagnosing cerebral venous thrombosis?',
+                answer: 'MR venography - shows absent flow in dural sinuses'
+            },
+            {
+                id: 81,
+                system: 'cns',
+                question: 'What is the characteristic feature of Dandy-Walker malformation?',
+                answer: 'Enlarged posterior fossa + absent cerebellar vermis'
+            },
+            {
+                id: 82,
+                system: 'cns',
+                question: 'What is useful in evaluating hemifacial spasm?',
+                answer: 'High-resolution MRI - vascular compression of facial nerve'
+            },
+            {
+                id: 83,
+                system: 'cns',
+                question: 'Where does vascular compression occur in trigeminal neuralgia?',
+                answer: 'Root entry zone of trigeminal nerve'
+            },
+            {
+                id: 84,
+                system: 'cns',
+                question: 'What is the characteristic finding of spinal dural arteriovenous fistula?',
+                answer: 'Dilated perimedullary veins + cord edema'
+            },
+            {
+                id: 85,
+                system: 'cns',
+                question: 'What is important in evaluating pineal region mass?',
+                answer: 'AFP + beta-HCG levels + imaging characteristics'
+            },
+            {
+                id: 86,
+                system: 'cns',
+                question: 'What is the MRI finding of leptomeningeal carcinomatosis?',
+                answer: 'Leptomeningeal enhancement + hydrocephalus'
+            },
+            {
+                id: 87,
+                system: 'cns',
+                question: 'What is the MRI sign of cervical spondylotic myelopathy?',
+                answer: 'T2 hyperintense signal in cord + cord compression'
+            },
+            {
+                id: 88,
+                system: 'cns',
+                question: 'What is the characteristic appearance of neurocysticercosis?',
+                answer: 'Cystic lesions + scolex + calcifications'
+            },
+            {
+                id: 89,
+                system: 'cns',
+                question: 'What is the brain MRI finding of tuberous sclerosis?',
+                answer: 'Cortical tubers + subependymal nodules + giant cell astrocytoma'
+            },
+            {
+                id: 90,
+                system: 'cns',
+                question: 'What is the MRI pattern of spinal cord infarction?',
+                answer: 'T2 hyperintense "owl eyes" sign in anterior cord'
+            },
+            {
+                id: 91,
+                system: 'cns',
+                question: 'What is the typical MRI appearance of acoustic neuroma?',
+                answer: 'CPA mass + internal auditory canal extension + enhancement'
+            },
+            {
+                id: 92,
+                system: 'cns',
+                question: 'What is the characteristic finding of cerebral amyloid angiopathy?',
+                answer: 'Multiple cortical/subcortical microbleeds on SWI'
+            },
+            {
+                id: 93,
+                system: 'cns',
+                question: 'What is the X-ray finding of spina bifida occulta?',
+                answer: 'Posterior arch defect without neural tissue herniation'
+            },
+            {
+                id: 94,
+                system: 'cns',
+                question: 'What is the MRI pattern of Wernicke encephalopathy?',
+                answer: 'T2 hyperintensity in mammillary bodies + periaqueductal region'
+            },
+            {
+                id: 95,
+                system: 'cns',
+                question: 'What is the characteristic location of central pontine myelinolysis?',
+                answer: 'Central pons - T2 hyperintense lesion'
+            },
+            {
+                id: 96,
+                system: 'cns',
+                question: 'How to differentiate arachnoid cyst from epidermoid cyst?',
+                answer: 'FLAIR - arachnoid cyst shows CSF signal, epidermoid is hyperintense'
+            },
+            {
+                id: 97,
+                system: 'cns',
+                question: 'What is the MRI appearance of spinal epidural abscess?',
+                answer: 'T2 hyperintense + rim enhancement + cord compression'
+            },
+            {
+                id: 98,
+                system: 'cns',
+                question: 'What is the MRI finding of carotid dissection?',
+                answer: 'Intramural hematoma + narrowed lumen + wall thickening'
+            },
+            {
+                id: 99,
+                system: 'cns',
+                question: 'What is the MRI sign of hippocampal sclerosis?',
+                answer: 'T2 hyperintensity + volume loss + loss of internal architecture'
+            },
+            {
+                id: 100,
+                system: 'cns',
+                question: 'What is the MRI finding of spinal cord tethering?',
+                answer: 'Low-lying conus medullaris (below L2 level)'
+            },
+
+            // CVS (HEART & VESSELS) - 40 Questions
+            {
+                id: 101,
+                system: 'cvs',
+                question: 'What is the gold standard for diagnosing coronary artery disease?',
+                answer: 'Invasive coronary angiography - direct visualization of coronary arteries'
+            },
+            {
+                id: 102,
+                system: 'cvs',
+                question: 'What is the emergency investigation for aortic dissection?',
+                answer: 'CT aortography - fast and accurate diagnosis'
+            },
+            {
+                id: 103,
+                system: 'cvs',
+                question: 'What is the X-ray finding of pulmonary edema?',
+                answer: 'Bat wing or butterfly appearance - bilateral perihilar infiltrates'
+            },
+            {
+                id: 104,
+                system: 'cvs',
+                question: 'What is the X-ray criteria for cardiomegaly?',
+                answer: 'Cardiothoracic ratio >50% on PA view'
+            },
+            {
+                id: 105,
+                system: 'cvs',
+                question: 'What is the X-ray finding of mitral stenosis?',
+                answer: 'Left atrial enlargement + pulmonary venous congestion'
+            },
+            {
+                id: 106,
+                system: 'cvs',
+                question: 'What is the best modality for evaluating aortic stenosis?',
+                answer: 'Echocardiography - valve area and gradient measurement'
+            },
+            {
+                id: 107,
+                system: 'cvs',
+                question: 'What is the X-ray appearance of pericardial effusion?',
+                answer: 'Water bottle heart - enlarged cardiac silhouette'
+            },
+            {
+                id: 108,
+                system: 'cvs',
+                question: 'What is the X-ray sign of coarctation of aorta?',
+                answer: 'Rib notching + "3 sign" on barium swallow'
+            },
+            {
+                id: 109,
+                system: 'cvs',
+                question: 'What is the X-ray appearance of tetralogy of Fallot?',
+                answer: 'Boot-shaped heart + decreased pulmonary vascularity'
+            },
+            {
+                id: 110,
+                system: 'cvs',
+                question: 'What is the X-ray finding of atrial septal defect?',
+                answer: 'Right heart enlargement + increased pulmonary vascularity'
+            },
+            {
+                id: 111,
+                system: 'cvs',
+                question: 'What is the hemodynamic effect of ventricular septal defect?',
+                answer: 'Left-to-right shunt + pulmonary overcirculation'
+            },
+            {
+                id: 112,
+                system: 'cvs',
+                question: 'What is the X-ray sign of patent ductus arteriosus?',
+                answer: 'Prominent aortic knob + increased pulmonary vascularity'
+            },
+            {
+                id: 113,
+                system: 'cvs',
+                question: 'What is the echo finding of hypertrophic cardiomyopathy?',
+                answer: 'Asymmetric septal hypertrophy + systolic anterior motion of mitral valve'
+            },
+            {
+                id: 114,
+                system: 'cvs',
+                question: 'What is the characteristic feature of dilated cardiomyopathy?',
+                answer: 'Four-chamber enlargement + reduced ejection fraction'
+            },
+            {
+                id: 115,
+                system: 'cvs',
+                question: 'What is the hemodynamic pattern of restrictive cardiomyopathy?',
+                answer: 'Dip and plateau pattern + biatrial enlargement'
+            },
+            {
+                id: 116,
+                system: 'cvs',
+                question: 'What is the echo sign of cardiac tamponade?',
+                answer: 'Ventricular interdependence + respiratory variation'
+            },
+            {
+                id: 117,
+                system: 'cvs',
+                question: 'What is the X-ray finding of aortic regurgitation?',
+                answer: 'Left ventricular enlargement + aortic root dilatation'
+            },
+            {
+                id: 118,
+                system: 'cvs',
+                question: 'What is the echo finding of mitral regurgitation?',
+                answer: 'Left atrial enlargement + regurgitant jet on color Doppler'
+            },
+            {
+                id: 119,
+                system: 'cvs',
+                question: 'What is the clinical significance of tricuspid regurgitation?',
+                answer: 'Pulmonary hypertension assessment + right heart failure'
+            },
+            {
+                id: 120,
+                system: 'cvs',
+                question: 'What is the best modality for diagnosing infective endocarditis?',
+                answer: 'Transesophageal echocardiography - better visualization of vegetations'
+            },
+            {
+                id: 121,
+                system: 'cvs',
+                question: 'What is the acute phase ECG change of myocardial infarction?',
+                answer: 'ST elevation + Q waves + T wave inversion'
+            },
+            {
+                id: 122,
+                system: 'cvs',
+                question: 'What is the significance of late gadolinium enhancement in cardiac MRI?',
+                answer: 'Myocardial scar/fibrosis - viability assessment'
+            },
+            {
+                id: 123,
+                system: 'cvs',
+                question: 'What is the MRI finding of arrhythmogenic right ventricular cardiomyopathy?',
+                answer: 'Right ventricular wall thinning + fatty infiltration'
+            },
+            {
+                id: 124,
+                system: 'cvs',
+                question: 'What is the CT finding of constrictive pericarditis?',
+                answer: 'Pericardial thickening + calcification + ventricular interdependence'
+            },
+            {
+                id: 125,
+                system: 'cvs',
+                question: 'What is the echo criteria for pulmonary hypertension?',
+                answer: 'TR velocity >2.8 m/s (PASP >35 mmHg)'
+            },
+            {
+                id: 126,
+                system: 'cvs',
+                question: 'What is the size criteria for aortic aneurysm surgery?',
+                answer: 'Ascending aorta >5.5 cm, descending aorta >6.5 cm'
+            },
+            {
+                id: 127,
+                system: 'cvs',
+                question: 'What is the best modality for evaluating carotid stenosis?',
+                answer: 'Carotid Doppler ultrasound - non-invasive and accurate'
+            },
+            {
+                id: 128,
+                system: 'cvs',
+                question: 'What is the first line investigation for diagnosing deep vein thrombosis?',
+                answer: 'Venous Doppler ultrasound - compression test'
+            },
+            {
+                id: 129,
+                system: 'cvs',
+                question: 'What is useful for evaluating peripheral arterial disease?',
+                answer: 'Ankle-brachial index + arterial Doppler'
+            },
+            {
+                id: 130,
+                system: 'cvs',
+                question: 'What is the Doppler criteria for renal artery stenosis?',
+                answer: 'Peak systolic velocity >180 cm/s + renal-aortic ratio >3.5'
+            },
+            {
+                id: 131,
+                system: 'cvs',
+                question: 'What is the finding of subclavian steal syndrome?',
+                answer: 'Reversed vertebral artery flow + arm claudication'
+            },
+            {
+                id: 132,
+                system: 'cvs',
+                question: 'What is used for screening abdominal aortic aneurysm?',
+                answer: 'Ultrasound abdomen - cost effective screening method'
+            },
+            {
+                id: 133,
+                system: 'cvs',
+                question: 'What is the significance of fractional flow reserve in cardiac catheterization?',
+                answer: 'Functional significance of coronary stenosis - <0.8 significant'
+            },
+            {
+                id: 134,
+                system: 'cvs',
+                question: 'What is the angiographic finding of Takayasu arteritis?',
+                answer: 'Smooth stenosis/occlusion of aorta and major branches'
+            },
+            {
+                id: 135,
+                system: 'cvs',
+                question: 'What is the cardiac manifestation of Marfan syndrome?',
+                answer: 'Aortic root dilatation + mitral valve prolapse'
+            },
+            {
+                id: 136,
+                system: 'cvs',
+                question: 'What is the X-ray finding of Eisenmenger syndrome?',
+                answer: 'Prominent central pulmonary arteries + peripheral pruning'
+            },
+            {
+                id: 137,
+                system: 'cvs',
+                question: 'What is the typical location of cardiac myxoma?',
+                answer: 'Left atrium attached to interatrial septum'
+            },
+            {
+                id: 138,
+                system: 'cvs',
+                question: 'What is the indication for stress echocardiography?',
+                answer: 'Coronary artery disease detection + viability assessment'
+            },
+            {
+                id: 139,
+                system: 'cvs',
+                question: 'What is the advantage of cardiac CT angiography?',
+                answer: 'Non-invasive coronary assessment + calcium scoring'
+            },
+            {
+                id: 140,
+                system: 'cvs',
+                question: 'What is the X-ray finding of pericarditis?',
+                answer: 'Normal heart size (unless effusion) + pericardial calcification'
+            },
+
+            // GI / HEPATOBILIARY - 40 Questions
+            {
+                id: 141,
+                system: 'gi',
+                question: 'What is the preferred modality for diagnosing acute appendicitis in adults?',
+                answer: 'CT abdomen with contrast - high sensitivity and specificity'
+            },
+            {
+                id: 142,
+                system: 'gi',
+                question: 'What is the first choice for pediatric appendicitis?',
+                answer: 'Ultrasound abdomen - no radiation exposure and accurate in skilled hands'
+            },
+            {
+                id: 143,
+                system: 'gi',
+                question: 'Where is the "string of pearls" sign seen in bowel obstruction?',
+                answer: 'X-ray abdomen erect view - multiple air-fluid levels in small bowel obstruction'
+            },
+            {
+                id: 144,
+                system: 'gi',
+                question: 'What is the X-ray sign of pneumoperitoneum?',
+                answer: 'Free air under diaphragm on erect chest X-ray'
+            },
+            {
+                id: 145,
+                system: 'gi',
+                question: 'What is the ultrasound appearance of intussusception?',
+                answer: 'Target sign or donut sign - bowel within bowel'
+            },
+            {
+                id: 146,
+                system: 'gi',
+                question: 'What is the ultrasound criteria for pyloric stenosis?',
+                answer: 'Pyloric muscle thickness >3mm + length >15mm'
+            },
+            {
+                id: 147,
+                system: 'gi',
+                question: 'What is the best modality for detecting gallstones?',
+                answer: 'Ultrasound abdomen - acoustic shadowing + gravity dependent'
+            },
+            {
+                id: 148,
+                system: 'gi',
+                question: 'What is the ultrasound finding of acute cholecystitis?',
+                answer: 'Gallbladder wall thickening + pericholecystic fluid + Murphy sign'
+            },
+            {
+                id: 149,
+                system: 'gi',
+                question: 'What is the MRCP finding of common bile duct obstruction?',
+                answer: 'Dilated intrahepatic ducts + abrupt cutoff + cause identification'
+            },
+            {
+                id: 150,
+                system: 'gi',
+                question: 'What is the CT appearance of pancreatic pseudocyst?',
+                answer: 'Well-defined fluid collection + no epithelial lining'
+            },
+            {
+                id: 151,
+                system: 'gi',
+                question: 'What is the CT grading of acute pancreatitis?',
+                answer: 'Balthazar grading - A to E based on inflammation + necrosis'
+            },
+            {
+                id: 152,
+                system: 'gi',
+                question: 'What is the characteristic enhancement pattern of hepatocellular carcinoma?',
+                answer: 'Arterial hyperenhancement + portal/delayed washout'
+            },
+            {
+                id: 153,
+                system: 'gi',
+                question: 'What is the MRI appearance of liver hemangioma?',
+                answer: 'T2 hyperintense + peripheral nodular enhancement'
+            },
+            {
+                id: 154,
+                system: 'gi',
+                question: 'What is the characteristic feature of focal nodular hyperplasia?',
+                answer: 'Central scar + spoke-wheel enhancement pattern'
+            },
+            {
+                id: 155,
+                system: 'gi',
+                question: 'What is the risk factor for hepatic adenoma?',
+                answer: 'Oral contraceptive use + risk of hemorrhage'
+            },
+            {
+                id: 156,
+                system: 'gi',
+                question: 'What is the imaging sign of portal hypertension?',
+                answer: 'Splenomegaly + varices + ascites + portal vein dilatation'
+            },
+            {
+                id: 157,
+                system: 'gi',
+                question: 'What is the CT finding of Budd-Chiari syndrome?',
+                answer: 'Hepatic vein thrombosis + caudate lobe hypertrophy'
+            },
+            {
+                id: 158,
+                system: 'gi',
+                question: 'What is the CT finding of Crohn disease?',
+                answer: 'Bowel wall thickening + skip lesions + mesenteric fat stranding'
+            },
+            {
+                id: 159,
+                system: 'gi',
+                question: 'What is the barium enema appearance of ulcerative colitis?',
+                answer: 'Lead pipe colon + loss of haustrations + continuous involvement'
+            },
+            {
+                id: 160,
+                system: 'gi',
+                question: 'What is the CT finding of diverticulitis?',
+                answer: 'Bowel wall thickening + pericolic fat stranding + diverticula'
+            },
+            {
+                id: 161,
+                system: 'gi',
+                question: 'What is used for detecting Meckel diverticulum?',
+                answer: 'Tc-99m pertechnetate scan - detects ectopic gastric mucosa'
+            },
+            {
+                id: 162,
+                system: 'gi',
+                question: 'What is the barium swallow appearance of esophageal varices?',
+                answer: 'Serpentine filling defects - "worm-eaten" appearance'
+            },
+            {
+                id: 163,
+                system: 'gi',
+                question: 'What is the barium swallow finding of achalasia?',
+                answer: 'Bird beak appearance + dilated esophagus'
+            },
+            {
+                id: 164,
+                system: 'gi',
+                question: 'What is the upper GI finding of gastric outlet obstruction?',
+                answer: 'Dilated stomach + delayed gastric emptying'
+            },
+            {
+                id: 165,
+                system: 'gi',
+                question: 'What is the X-ray sign of peptic ulcer perforation?',
+                answer: 'Pneumoperitoneum - free air under diaphragm'
+            },
+            {
+                id: 166,
+                system: 'gi',
+                question: 'What is the contrast enema finding of Hirschsprung disease?',
+                answer: 'Transition zone + dilated proximal bowel + narrow distal segment'
+            },
+            {
+                id: 167,
+                system: 'gi',
+                question: 'What is the X-ray finding of necrotizing enterocolitis?',
+                answer: 'Pneumatosis intestinalis + portal venous gas'
+            },
+            {
+                id: 168,
+                system: 'gi',
+                question: 'What is the X-ray appearance of volvulus?',
+                answer: 'Coffee bean sign (sigmoid) + bird beak sign (cecal)'
+            },
+            {
+                id: 169,
+                system: 'gi',
+                question: 'What is the CT angiography finding of mesenteric ischemia?',
+                answer: 'Vessel occlusion + bowel wall thickening + pneumatosis'
+            },
+            {
+                id: 170,
+                system: 'gi',
+                question: 'What is the imaging feature of liver cirrhosis?',
+                answer: 'Surface nodularity + volume redistribution + portal hypertension signs'
+            },
+            {
+                id: 171,
+                system: 'gi',
+                question: 'What is the classification of choledochal cyst?',
+                answer: 'Todani classification - Type I to V based on location'
+            },
+            {
+                id: 172,
+                system: 'gi',
+                question: 'What is the MRCP appearance of primary sclerosing cholangitis?',
+                answer: 'Beading of bile ducts + strictures + dilatations'
+            },
+            {
+                id: 173,
+                system: 'gi',
+                question: 'What is the characteristic feature of Caroli disease?',
+                answer: 'Congenital intrahepatic bile duct dilatation'
+            },
+            {
+                id: 174,
+                system: 'gi',
+                question: 'What is important in CT staging of gastric carcinoma?',
+                answer: 'Wall thickening + lymph nodes + distant metastases'
+            },
+            {
+                id: 175,
+                system: 'gi',
+                question: 'What is used for colorectal carcinoma screening?',
+                answer: 'CT colonography (virtual colonoscopy) - non-invasive'
+            },
+            {
+                id: 176,
+                system: 'gi',
+                question: 'What is the CT appearance of pancreatic ductal adenocarcinoma?',
+                answer: 'Hypoenhancing mass + ductal dilatation + vascular encasement'
+            },
+            {
+                id: 177,
+                system: 'gi',
+                question: 'What is the CT grading of splenic laceration?',
+                answer: 'Grade I-V based on capsular tear + parenchymal involvement'
+            },
+            {
+                id: 178,
+                system: 'gi',
+                question: 'What is the CT sign of active bleeding in liver trauma?',
+                answer: 'Contrast extravasation + hematoma expansion'
+            },
+            {
+                id: 179,
+                system: 'gi',
+                question: 'What is the characteristic feature of gastrointestinal stromal tumor (GIST)?',
+                answer: 'Exophytic growth + heterogeneous enhancement + c-kit positive'
+            },
+            {
+                id: 180,
+                system: 'gi',
+                question: 'What is the imaging finding of Zollinger-Ellison syndrome?',
+                answer: 'Multiple peptic ulcers + pancreatic islet cell tumor'
+            },
+
+            // MUSCULOSKELETAL - 30 Questions
+            {
+                id: 181,
+                system: 'msk',
+                question: 'What is the first line investigation for fracture diagnosis?',
+                answer: 'X-ray 2 views (AP + Lateral) - cost effective and readily available'
+            },
+            {
+                id: 182,
+                system: 'msk',
+                question: 'What is the best modality for soft tissue injury (ligament/meniscus)?',
+                answer: 'MRI - excellent soft tissue contrast and multiplanar imaging'
+            },
+            {
+                id: 183,
+                system: 'msk',
+                question: 'What is the most specific investigation for diagnosing osteomyelitis?',
+                answer: 'MRI - can detect early changes and shows soft tissue involvement'
+            },
+            {
+                id: 184,
+                system: 'msk',
+                question: 'What special view is needed for scaphoid fracture?',
+                answer: 'Scaphoid view (PA with ulnar deviation) + MRI if X-ray negative'
+            },
+            {
+                id: 185,
+                system: 'msk',
+                question: 'What is the Garden classification for hip fracture?',
+                answer: 'Grade I-IV based on displacement + angulation'
+            },
+            {
+                id: 186,
+                system: 'msk',
+                question: 'What is the MRI appearance of avascular necrosis?',
+                answer: 'Double line sign + bone marrow edema + subchondral collapse'
+            },
+            {
+                id: 187,
+                system: 'msk',
+                question: 'What is the MRI finding of rotator cuff tear?',
+                answer: 'Tendon discontinuity + fluid signal + muscle atrophy'
+            },
+            {
+                id: 188,
+                system: 'msk',
+                question: 'What is the MRI sign of ACL tear?',
+                answer: 'Fiber discontinuity + bone bruise + posterior cruciate ligament buckling'
+            },
+            {
+                id: 189,
+                system: 'msk',
+                question: 'What is the MRI appearance of meniscal tear?',
+                answer: 'Intrameniscal signal extending to articular surface'
+            },
+            {
+                id: 190,
+                system: 'msk',
+                question: 'What is important in bone tumor evaluation?',
+                answer: 'Location, age, matrix, margins, soft tissue involvement'
+            },
+            {
+                id: 191,
+                system: 'msk',
+                question: 'What is the characteristic X-ray finding of osteosarcoma?',
+                answer: 'Sunburst pattern + Codman triangle + soft tissue mass'
+            },
+            {
+                id: 192,
+                system: 'msk',
+                question: 'What is the typical appearance of Ewing sarcoma?',
+                answer: 'Onion skin periosteal reaction + diaphyseal location'
+            },
+            {
+                id: 193,
+                system: 'msk',
+                question: 'What is the characteristic location of giant cell tumor?',
+                answer: 'Epiphyseal location in skeletally mature patients'
+            },
+            {
+                id: 194,
+                system: 'msk',
+                question: 'What is the CT finding of osteoid osteoma?',
+                answer: 'Central nidus + surrounding sclerosis + night pain'
+            },
+            {
+                id: 195,
+                system: 'msk',
+                question: 'What is the X-ray appearance of chondrosarcoma?',
+                answer: 'Chondroid matrix + endosteal scalloping + soft tissue mass'
+            },
+            {
+                id: 196,
+                system: 'msk',
+                question: 'What are the common primary sites for bone metastases?',
+                answer: 'Breast, lung, prostate, kidney, thyroid'
+            },
+            {
+                id: 197,
+                system: 'msk',
+                question: 'What is the gold standard for diagnosing osteoporosis?',
+                answer: 'DEXA scan - T-score <-2.5 diagnostic'
+            },
+            {
+                id: 198,
+                system: 'msk',
+                question: 'What is the X-ray finding of septic arthritis?',
+                answer: 'Joint space narrowing + bone destruction + soft tissue swelling'
+            },
+            {
+                id: 199,
+                system: 'msk',
+                question: 'What is the characteristic X-ray pattern of rheumatoid arthritis?',
+                answer: 'Symmetric joint involvement + marginal erosions + osteoporosis'
+            },
+            {
+                id: 200,
+                system: 'msk',
+                question: 'What is the X-ray finding of osteoarthritis?',
+                answer: 'Joint space narrowing + osteophytes + subchondral sclerosis + cysts'
+            },
+            {
+                id: 201,
+                system: 'msk',
+                question: 'What is the X-ray appearance of ankylosing spondylitis?',
+                answer: 'Bamboo spine + sacroiliitis + syndesmophytes'
+            },
+            {
+                id: 202,
+                system: 'msk',
+                question: 'What is the X-ray finding of gout?',
+                answer: 'Punched out erosions + overhanging edges + preserved joint space'
+            },
+            {
+                id: 203,
+                system: 'msk',
+                question: 'What is the X-ray appearance of Paget disease?',
+                answer: 'Mixed lytic-sclerotic lesions + bone expansion + coarsened trabeculae'
+            },
+            {
+                id: 204,
+                system: 'msk',
+                question: 'What is the MRI finding of stress fracture?',
+                answer: 'Bone marrow edema + cortical break + periosteal reaction'
+            },
+            {
+                id: 205,
+                system: 'msk',
+                question: 'What is the clinical sign of compartment syndrome?',
+                answer: 'Pain out of proportion + passive stretch pain + paresthesias'
+            },
+            {
+                id: 206,
+                system: 'msk',
+                question: 'What is the ultrasound criteria for developmental dysplasia of hip?',
+                answer: 'Alpha angle <60° + beta angle >77° (Graf classification)'
+            },
+            {
+                id: 207,
+                system: 'msk',
+                question: 'What is the X-ray finding of slipped capital femoral epiphysis?',
+                answer: 'Posterior-inferior displacement of femoral head'
+            },
+            {
+                id: 208,
+                system: 'msk',
+                question: 'What is the MRI staging of Legg-Calve-Perthes disease?',
+                answer: 'Lateral pillar classification based on lateral pillar involvement'
+            },
+            {
+                id: 209,
+                system: 'msk',
+                question: 'What is used for bone age assessment?',
+                answer: 'Left hand X-ray + Greulich-Pyle atlas comparison'
+            },
+            {
+                id: 210,
+                system: 'msk',
+                question: 'What is the characteristic pattern of myositis ossificans?',
+                answer: 'Peripheral calcification + central lucency (zoning phenomenon)'
+            },
+
+            // GU + BREAST + REPRODUCTIVE + MISCELLANEOUS - 30 Questions
+            {
+                id: 211,
+                system: 'gu',
+                question: 'What is the most sensitive modality for detecting renal stones?',
+                answer: 'NCCT KUB - can detect even smallest stones, no contrast needed'
+            },
+            {
+                id: 212,
+                system: 'gu',
+                question: 'What is the safest modality for fetal monitoring in pregnancy?',
+                answer: 'Ultrasound - no ionizing radiation, real-time imaging, cost effective'
+            },
+            {
+                id: 213,
+                system: 'gu',
+                question: 'What is the emergency investigation for testicular torsion?',
+                answer: 'Color Doppler ultrasound - quickly assesses blood flow'
+            },
+            {
+                id: 214,
+                system: 'gu',
+                question: 'What is the characteristic CT appearance of renal cell carcinoma?',
+                answer: 'Heterogeneous enhancement + necrosis + calcification'
+            },
+            {
+                id: 215,
+                system: 'gu',
+                question: 'What is the ultrasound criteria for polycystic kidney disease?',
+                answer: 'Multiple bilateral cysts + enlarged kidneys + family history'
+            },
+            {
+                id: 216,
+                system: 'gu',
+                question: 'What is the grading of hydronephrosis?',
+                answer: 'Grade 1-4 based on pelvicalyceal dilatation severity'
+            },
+            {
+                id: 217,
+                system: 'gu',
+                question: 'What is the best modality for bladder carcinoma staging?',
+                answer: 'MRI pelvis - for muscle invasion assessment'
+            },
+            {
+                id: 218,
+                system: 'gu',
+                question: 'What is used for prostate carcinoma screening?',
+                answer: 'PSA + Digital rectal exam + TRUS-guided biopsy'
+            },
+            {
+                id: 219,
+                system: 'gu',
+                question: 'How to differentiate ovarian cyst from solid mass?',
+                answer: 'Ultrasound - cyst is anechoic, solid mass is echogenic with vascularity'
+            },
+            {
+                id: 220,
+                system: 'gu',
+                question: 'What is the ultrasound finding of ectopic pregnancy?',
+                answer: 'Empty uterus + adnexal mass + free fluid + positive beta-HCG'
+            },
+            {
+                id: 221,
+                system: 'gu',
+                question: 'What is the MRI appearance of uterine fibroid?',
+                answer: 'T2 hypointense + well-defined + may show degeneration'
+            },
+            {
+                id: 222,
+                system: 'gu',
+                question: 'What is the MRI finding of endometriosis?',
+                answer: 'Chocolate cysts + T1 hyperintense + T2 shading'
+            },
+            {
+                id: 223,
+                system: 'gu',
+                question: 'What is the gold standard for breast cancer screening?',
+                answer: 'Mammography - 40+ years, ultrasound for dense breasts'
+            },
+            {
+                id: 224,
+                system: 'gu',
+                question: 'How to differentiate breast cyst from solid mass?',
+                answer: 'Ultrasound - cyst is anechoic with posterior enhancement'
+            },
+            {
+                id: 225,
+                system: 'gu',
+                question: 'What is the significance of BIRADS classification?',
+                answer: 'Breast imaging reporting - 1 (normal) to 6 (proven malignancy)'
+            },
+            {
+                id: 226,
+                system: 'gu',
+                question: 'What is the Doppler finding of varicocele?',
+                answer: 'Dilated pampiniform plexus + reflux on Valsalva'
+            },
+            {
+                id: 227,
+                system: 'gu',
+                question: 'What is the MRA finding of renal artery stenosis?',
+                answer: 'Vessel narrowing + post-stenotic dilatation + collaterals'
+            },
+            {
+                id: 228,
+                system: 'gu',
+                question: 'What is the CT finding of acute pyelonephritis?',
+                answer: 'Wedge-shaped hypodensity + striated nephrogram'
+            },
+            {
+                id: 229,
+                system: 'gu',
+                question: 'What is the characteristic feature of horseshoe kidney?',
+                answer: 'Fusion of lower poles + malrotation + increased UTI risk'
+            },
+            {
+                id: 230,
+                system: 'gu',
+                question: 'What is the best modality for cervical carcinoma staging?',
+                answer: 'MRI pelvis - local extent + parametrial invasion'
+            },
+            {
+                id: 231,
+                system: 'gu',
+                question: 'What is the ultrasound classification of placenta previa?',
+                answer: 'Complete, partial, marginal based on cervical os coverage'
+            },
+            {
+                id: 232,
+                system: 'gu',
+                question: 'What is the optimal time for fetal anomaly screening?',
+                answer: '18-22 weeks - detailed anatomical survey'
+            },
+            {
+                id: 233,
+                system: 'gu',
+                question: 'What is the first line investigation for evaluating thyroid nodule?',
+                answer: 'Ultrasound thyroid + TSH + FNAC if indicated'
+            },
+            {
+                id: 234,
+                system: 'gu',
+                question: 'What is used for localizing parathyroid adenoma?',
+                answer: 'Tc-99m Sestamibi scan + ultrasound'
+            },
+            {
+                id: 235,
+                system: 'gu',
+                question: 'What is important for characterizing adrenal mass?',
+                answer: 'CT attenuation values + washout characteristics'
+            },
+            {
+                id: 236,
+                system: 'gu',
+                question: 'What is the characteristic imaging feature of pheochromocytoma?',
+                answer: 'T2 hyperintense ("light bulb sign") + avid enhancement'
+            },
+            {
+                id: 237,
+                system: 'gu',
+                question: 'What is the best modality for lymphoma staging?',
+                answer: 'PET-CT - metabolic activity + anatomical information'
+            },
+            {
+                id: 238,
+                system: 'gu',
+                question: 'What does superscan pattern mean in bone scan?',
+                answer: 'Diffuse skeletal metastases + absent kidney/bladder activity'
+            },
+            {
+                id: 239,
+                system: 'gu',
+                question: 'What is the V/Q scan interpretation for pulmonary embolism?',
+                answer: 'High probability = multiple segmental perfusion defects'
+            },
+            {
+                id: 240,
+                system: 'gu',
+                question: 'What does ALARA principle mean in radiation safety?',
+                answer: 'As Low As Reasonably Achievable - dose optimization'
+            }
+        ];
+
+        let currentQuestions = [...questions];
+        let filteredQuestions = [...questions];
+
+        function initializeApp() {
+            updateStats();
+            // Don't display questions initially - show section selection
+        }
+
+        function updateStats() {
+            const systemCounts = {
+                chest: questions.filter(q => q.system === 'chest').length,
+                cns: questions.filter(q => q.system === 'cns').length,
+                cvs: questions.filter(q => q.system === 'cvs').length,
+                gi: questions.filter(q => q.system === 'gi').length,
+                msk: questions.filter(q => q.system === 'msk').length,
+                gu: questions.filter(q => q.system === 'gu').length
+            };
+
+            document.getElementById('totalQuestions').textContent = questions.length;
+            document.getElementById('chestCount').textContent = systemCounts.chest;
+            document.getElementById('cnsCount').textContent = systemCounts.cns;
+            document.getElementById('cvsCount').textContent = systemCounts.cvs;
+            document.getElementById('giCount').textContent = systemCounts.gi;
+            document.getElementById('mskCount').textContent = systemCounts.msk;
+            document.getElementById('guCount').textContent = systemCounts.gu;
+        }
+
+        function showSection(system) {
+            // Hide section grid and show back button
+            document.querySelector('.section-grid').style.display = 'none';
+            document.querySelector('.section-navigation h3').style.display = 'none';
+            document.getElementById('backButtonContainer').classList.remove('hidden');
+            
+            // Show search box
+            document.getElementById('searchBox').style.display = 'block';
+            
+            // Filter questions
+            currentQuestions = questions.filter(q => q.system === system);
+            filteredQuestions = [...currentQuestions];
+            displayQuestions();
+            
+            // Scroll to questions
+            document.getElementById('questionsContainer').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function showAllSections() {
+            // Show section grid and hide back button
+            document.querySelector('.section-grid').style.display = 'grid';
+            document.querySelector('.section-navigation h3').style.display = 'block';
+            document.getElementById('backButtonContainer').classList.add('hidden');
+            
+            // Hide search box and questions
+            document.getElementById('searchBox').style.display = 'none';
+            document.getElementById('questionsContainer').innerHTML = '';
+            
+            // Clear search
+            document.getElementById('searchBox').value = '';
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function searchQuestions() {
+            const searchTerm = document.getElementById('searchBox').value.toLowerCase();
+            
+            if (searchTerm === '') {
+                filteredQuestions = [...currentQuestions];
+            } else {
+                filteredQuestions = currentQuestions.filter(q => 
+                    q.question.toLowerCase().includes(searchTerm) || 
+                    q.answer.toLowerCase().includes(searchTerm)
+                );
+            }
+            
+            displayQuestions();
+        }
+
+        function displayQuestions() {
+            const container = document.getElementById('questionsContainer');
+            container.innerHTML = '';
+
+            if (filteredQuestions.length === 0) {
+                const noResults = document.createElement('div');
+                noResults.className = 'section-header';
+                noResults.textContent = '🔍 No questions found. Try a different search term.';
+                container.appendChild(noResults);
+                return;
+            }
+
+            // Get the system name for header
+            const systemNames = {
+                chest: '🫁 Chest / Respiratory System',
+                cns: '🧠 CNS (Brain & Spine)',
+                cvs: '❤️ CVS (Heart & Vessels)',
+                gi: '🫄 Gastrointestinal / Hepatobiliary',
+                msk: '🦴 Musculoskeletal',
+                gu: '🫘 GU + Breast + Reproductive + Miscellaneous'
+            };
+
+            // Add section header if showing single system
+            if (filteredQuestions.length > 0) {
+                const systemKey = filteredQuestions[0].system;
+                const sectionHeader = document.createElement('div');
+                sectionHeader.className = 'section-header';
+                sectionHeader.textContent = `${systemNames[systemKey]} (${filteredQuestions.length} Questions)`;
+                container.appendChild(sectionHeader);
+            }
+
+            // Add all questions
+            filteredQuestions.forEach(question => {
+                container.appendChild(createQACard(question));
+            });
+        }
+
+        function createQACard(question) {
+            const card = document.createElement('div');
+            card.className = 'qa-card';
+            
+            card.innerHTML = `
+                <div class="question">
+                    <span class="question-label">Q${question.id}</span>
+                    ${question.question}
+                </div>
+                
+                <div class="answer">
+                    <span class="answer-label">A${question.id}</span>
+                    ${question.answer}
+                </div>
+            `;
+            
+            return card;
+        }
+
+        // Initialize the app when page loads
+        document.addEventListener('DOMContentLoaded', initializeApp);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'974a1d50e3dcf647',t:'MTc1NjExNDY4Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
